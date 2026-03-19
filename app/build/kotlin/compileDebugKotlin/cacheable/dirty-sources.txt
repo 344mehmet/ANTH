@@ -1,0 +1,8 @@
+/home/pardus/Masaüstü/AN/ANTH/app/src/main/java/com/example/sshconnection/ssh/SshClientManager.kt
+/home/pardus/Masaüstü/AN/ANTH/app/src/main/java/com/example/sshconnection/ssh/SshServerService.kt
+/home/pardus/Masaüstü/AN/ANTH/app/src/main/java/com/example/sshconnection/ssh/SshServerManager.kt
+/home/pardus/Masaüstü/AN/ANTH/app/src/main/java/com/example/sshconnection/ui/SshViewModel.kt
+/home/pardus/Masaüstü/AN/ANTH/app/src/main/java/com/example/sshconnection/MainActivity.kt
+/home/pardus/Masaüstü/AN/ANTH/app/src/main/java/com/example/sshconnection/ui/theme/Color.kt
+/home/pardus/Masaüstü/AN/ANTH/app/src/main/java/com/example/sshconnection/ui/theme/Type.kt
+/home/pardus/Masaüstü/AN/ANTH/app/src/main/java/com/example/sshconnection/ui/theme/Theme.kt

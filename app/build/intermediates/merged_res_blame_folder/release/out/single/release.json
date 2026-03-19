@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.sshconnection.app-merged_res-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.sshconnection.app-main-41:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.sshconnection.app-merged_res-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.sshconnection.app-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
