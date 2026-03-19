@@ -6,6 +6,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.sshconnection.ssh.SshClientManager
 import com.example.sshconnection.ssh.SshServerManager
+import com.example.sshconnection.ssh.SshServerService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import java.io.File
